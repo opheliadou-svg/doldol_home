@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학 | 별을 향한 질문, 과학으로 답하다</title>
+  <meta name="description" content="태양계, 항성과 은하, 우주론, 우주 탐사까지. 우주과학을 정확하고 쉽게 소개하고 퀴즈로 확인하는 홈페이지">
+  <meta name="theme-color" content="#0A1630">
+  <meta property="og:title" content="우주과학 | 별을 향한 질문, 과학으로 답하다">
+  <meta property="og:description" content="태양계부터 우주론까지, 읽고 풀어보는 우주과학.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="우주과학 홈">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>우주과학<small>SPACE SCIENCE</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="#fields">탐구 분야</a></li>
+          <li><a href="solar-system.html">태양계</a></li>
+          <li><a href="solar-3d.html">태양계 3D</a></li>
+          <li><a href="#numbers">숫자로 보는 우주</a></li>
+          <li><a href="#timeline">탐사 연대기</a></li>
+          <li><a href="#quiz" class="btn btn-sm">퀴즈 풀기</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 히어로 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Explore the Universe</p>
+        <h1>별을 향한 질문,<br><em>과학</em>으로 답하다</h1>
+        <p class="lead">태양계에서 우주의 시작까지. 관측과 증거로 밝혀낸 우주의 모습을 읽고, 오른쪽 퀴즈로 바로 확인해 보세요.</p>
+        <div class="hero-cta">
+          <a href="#fields" class="btn">탐구 시작하기</a>
+          <a href="#quiz" class="btn btn-ghost">퀴즈 풀어보기</a>
+        </div>
+      </div>
+      <div class="planet-system" aria-hidden="true">
+        <div class="planet"></div>
+        <div class="ring"></div>
+        <div class="moon-orbit"><span class="moon"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 본문 + 사이드바 -->
+  <div class="container layout">
+    <main id="main" class="content">
+
+      <!-- 탐구 분야 -->
+      <section id="fields" class="section">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · Fields</p>
+          <h2>우주과학의 네 가지 탐구 분야</h2>
+        </header>
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card-no">01</span>
+            <h3>태양계</h3>
+            <p>태양과 8개 행성, 왜소행성, 소행성, 혜성. 우리와 가장 가까운 우주의 구조와 기원을 다룹니다.</p>
+            <a href="solar-system.html" class="card-link">태양계 페이지 보기 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="card reveal">
+            <span class="card-no">02</span>
+            <h3>항성과 은하</h3>
+            <p>별은 어떻게 태어나고 죽는가. 수천억 개의 별이 모인 은하의 구조와 진화를 살펴봅니다.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-no">03</span>
+            <h3>우주론</h3>
+            <p>빅뱅, 우주 배경 복사, 우주 팽창. 우주 전체의 시작과 미래를 관측 증거로 탐구합니다.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-no">04</span>
+            <h3>우주 탐사</h3>
+            <p>인공위성, 탐사선, 우주망원경. 인류가 우주로 나아가 직접 확인해 온 기록을 정리합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 숫자로 보는 우주 -->
+      <section id="numbers" class="section">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 · Numbers</p>
+          <h2>숫자로 보는 우주</h2>
+        </header>
+        <div class="stats">
+          <div class="stat reveal">
+            <p class="stat-label">진공에서의 빛의 속도</p>
+            <strong><span class="count" data-target="299792458">0</span><small>m/s</small></strong>
+          </div>
+          <div class="stat reveal">
+            <p class="stat-label">태양 빛이 지구에 닿는 시간</p>
+            <strong>약 8<small>분</small> 20<small>초</small></strong>
+          </div>
+          <div class="stat reveal">
+            <p class="stat-label">관측으로 추정한 우주의 나이</p>
+            <strong>약 138<small>억 년</small></strong>
+          </div>
+          <div class="stat reveal">
+            <p class="stat-label">우리 은하(원반)의 지름</p>
+            <strong>약 10<small>만 광년</small></strong>
+          </div>
+        </div>
+        <p class="note reveal">1 천문단위(AU) = 149,597,870.7 km · 지구와 태양 사이 평균 거리를 기준으로 정의한 값입니다.</p>
+      </section>
+
+      <!-- 탐사 연대기 -->
+      <section id="timeline" class="section">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 · Timeline</p>
+          <h2>우주 탐사 연대기</h2>
+        </header>
+        <ol class="timeline">
+          <li class="reveal"><time>1957</time><div><h3>스푸트니크 1호</h3><p>소련이 발사한 인류 최초의 인공위성.</p></div></li>
+          <li class="reveal"><time>1961</time><div><h3>유리 가가린</h3><p>보스토크 1호로 인류 최초 유인 우주비행에 성공.</p></div></li>
+          <li class="reveal"><time>1969</time><div><h3>아폴로 11호</h3><p>닐 암스트롱과 버즈 올드린, 인류 최초로 달 표면에 착륙.</p></div></li>
+          <li class="reveal"><time>1990</time><div><h3>허블 우주망원경</h3><p>지구 대기 밖에서 가시광선 중심으로 우주를 관측.</p></div></li>
+          <li class="reveal"><time>2021</time><div><h3>제임스 웹 우주망원경</h3><p>적외선으로 초기 우주의 은하를 관측하기 위해 발사.</p></div></li>
+          <li class="reveal"><time>2022</time><div><h3>다누리</h3><p>대한민국 최초의 달 궤도선, 달 궤도에서 과학 임무 수행.</p></div></li>
+        </ol>
+      </section>
+    </main>
+
+    <!-- 오른쪽 사이드바: 문제 카드 -->
+    <aside id="quiz" class="sidebar" aria-labelledby="quiz-title">
+      <div class="sidebar-inner">
+        <div class="quiz-head">
+          <div>
+            <p class="eyebrow">Space Quiz</p>
+            <h2 id="quiz-title">오늘의 우주 퀴즈</h2>
+          </div>
+          <div class="score" aria-live="polite">
+            <strong id="score">0</strong><span>/ <span id="total">0</span></span>
+          </div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="퀴즈 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span id="progress-bar"></span>
+        </div>
+        <div id="quiz-list" class="quiz-list"></div>
+        <button id="quiz-reset" class="btn btn-ghost btn-block" type="button">다시 풀기</button>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> 우주과학. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/quiz-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
